@@ -75,7 +75,7 @@ function showcase(arr){
     });
 }
 
-// IMPORTANT: call the function
+
 showcase(users);
 let inp = document.querySelector("input");
 inp.addEventListener("input", function(){

@@ -24,7 +24,7 @@ body{
     gap : 18px
 }
 
-/* Corrected selector - changed .bg img to .bg-img */
+
 .bg-img{
     width: 100%;
     height: 100%;
